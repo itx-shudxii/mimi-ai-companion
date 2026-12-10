@@ -67,7 +67,6 @@ Replace pose swapping with continuous 2D skeletal/frame animation and add actual
 
 ## System Architecture
 
-```mermaid
 flowchart TD
     U[User Interaction] <--> G[Godot Character and World]
     G <--> B[AI Backend]
@@ -80,4 +79,5 @@ flowchart TD
     G --> A[Expressions, Movement and Object Interaction]
 
 The AI backend interprets interactions, reasons about unfamiliar objects, retrieves relevant memories and selects character actions. Godot executes the selected actions through its animation and interaction systems.
+
 This diagram represents the intended architecture; not all components are implemented yet.
