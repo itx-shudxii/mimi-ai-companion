@@ -65,8 +65,9 @@ The default is `gpt-6-luna`, which supports image input and Structured Outputs i
 
 Replace pose swapping with continuous 2D skeletal/frame animation and add actual pick-up/put-down/turn-over interactions for objects. Then add voice input, speech generation, mouth animation and Android testing. Do not call the prototype finished until these are implemented and tested.
 
-System Architecture
+## System Architecture
 
+```mermaid
 flowchart TD
     U[User Interaction] <--> G[Godot Character and World]
     G <--> B[AI Backend]
@@ -79,5 +80,4 @@ flowchart TD
     G --> A[Expressions, Movement and Object Interaction]
 
 The AI backend interprets interactions, reasons about unfamiliar objects, retrieves relevant memories and selects character actions. Godot executes the selected actions through its animation and interaction systems.
-
 This diagram represents the intended architecture; not all components are implemented yet.
