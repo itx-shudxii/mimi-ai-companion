@@ -78,6 +78,6 @@ flowchart TD
     D --> G
     G --> A[Expressions, Movement and Object Interaction]
 
-The AI backend is responsible for interpreting interactions, reasoning about unfamiliar objects, retrieving relevant memories and selecting character actions. Godot executes the selected actions through the animation and interaction systems.
+The AI backend interprets interactions, reasons about unfamiliar objects, retrieves relevant memories and selects character actions. Godot executes the selected actions through its animation and interaction systems.
 
-Architecture represents the intended system design; not all components are implemented yet.
+This diagram represents the intended architecture; not all components are implemented yet.
